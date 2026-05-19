@@ -60,3 +60,17 @@ function osztalyValasztas() {
 document.addEventListener("DOMContentLoaded", () => {
     osztalyValasztas();
 });
+
+
+fetch("szuloi_nyilatkozat.txt")
+    .then((response) => response.text())
+    .then((data) => {   
+        document.getElementById("nyomtavany").textContent = data;
+    })
+    .catch((error) => {
+        console.error("Hiba a fájl beolvasásakor:", error);
+    }); 
+
+function kervenyValasztas() {
+    
+}
